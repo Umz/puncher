@@ -1,106 +1,16 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
-    
+    <title>Platform Punch Off | Umz Games</title>
+    <link rel="icon" type="image/png" href="favicon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Gajraj+One&family=Kanit&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" type="text/css" href="styles/common.css" />
-
-    <title>Platform Punch Off | Umz Games</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Bungee+Inline&family=Kanit&display=swap" rel="stylesheet">
   </head>
   <body>
-    <div id="boot-container">
-      <div id="boot-holder">
-        <img id="boot-logo" src="src/assets/UmzGames.png" alt="Umz Games" />
-      </div>
-    </div>
-    <div id="logo-container" class="fullscreen overlay">
-      <div id="logo-holder" class="fullscreen flex">
-        <img id="logo-img" src="src/assets/logo2.png" alt="Platform Puncher" />
-      </div>
-    </div>
-    <div id="menu-container" class="fullscreen overlay">
-      <div id="menu-holder" class="flex">
-        <div id="menu-play" class="flex-1 menu-item menu-active">Play</div>
-        <div id="menu-how" class="flex-1 menu-item">How</div>
-        <div id="menu-credits" class="flex-1 menu-item">Credits</div>
-        <!--<div id="menu-exit" class="flex-1 menu-item">Exit</div>-->
-      </div>
-      <div id="menu-version">
-        Version
-      </div>
-      <div id="menu-score">
-        Highscore
-      </div>
-    </div>
-    <div id="how-container" class="fullscreen overlay popup-menu">
-      <div id="how-holder" class="menu-info-box">
-          <h2>How To Play</h2>
-          <p>Press Left to Block and Right to Attack when the arrows show. Numpad controls also avaialble (2-4-5-6-8)</p>
-          <p>Press the command faster than your opponent otherwise you'll be hit.</p>
-          <p>First to run out of health... loses..</p>
-      </div>
-    </div>
-    <div id="credits-container" class="fullscreen overlay popup-menu">
-      <div id="credits-holder" class="menu-info-box">
-          <h2>Credits</h2>
-          <p>Crafted at Umz Games for Smart TVs and remote control play.</p>
-          <p>Many of the graphics and sounds are sourced and adapted from OpenGameArt.org (OGA) pixabay.com and freesound.org</p>
-          <p id="credits-specific">
-            Licensed Usage (CC-BY 3.0):
-            <br />
-            Platformer Tileset: By Zack Alvarado [OGA/content/platformer-tilesets]
-            <br />
-            Fighting music.mp3 by ShortRecord [https://freesound.org/people/ShortRecord/sounds/548619]
-            <br />
-            'Blocky' adapted by Umz Games based on a rendition of an original character By Zack Alvarado
-            <br />
-            Multiple charactrers adapted by DezrasDragons [https://opengameart.org/users/dezrasdragons]
-            <br />
-            All Characters are adapted from 'Classic Hero' [OGA] by GrafxKid [https://grafxkid.tumblr.com/]
-          </p>
-      </div>
-    </div>
-    <div id="select-container" class="fullscreen overlay">
-      <div id="select-holder">
-        <h2 id="choice-title">Play Again?</h2>
-        <p id="choice-subtitle">Surpass your limits.</p>
-        <div id="select-choices" class="flex">
-          <div id="choice-left" class="flex-1 choice-active choice-item">
-            <img id="choice-left-img" src="src/assets/hud_tick.png" alt="Tick" />
-          </div>
-          <div id="choice-right" class="flex-1 choice-item">
-            <img id="choice-right-img" src="src/assets/hud_cross.png" alt="Tick" />
-          </div>
-        </div>
-      </div>
-    </div>
-    <div id="hud-container" class="fullscreen overlay">
-      <div id="hud-arrows">
-        <img id="hud-arrow-left" src="src/assets/hud_left.png" alt="LEFT" />
-        <img id="hud-arrow-right" src="src/assets/hud_right.png" alt="RIGHT" />
-      </div>
-      <div id="hud-health" class="flex">
-        <div class="flex-1">
-          <div class="hp-bar"><div id="hp-player" class="hp-fill"></div></div>
-          <span id="hud-player-name">Tolu</span>
-        </div>
-        <div class="flex-1 right">
-          <div class="hp-bar"><div id="hp-opponent" class="hp-fill"></div></div>
-          <span id="hud-opponent-name">Opponent</span>
-        </div>
-      </div>
-      <div id="hud-round">
-        Round 1
-      </div>
-      <div id="hud-ready">
-        Get Ready.
-      </div>
-    </div>
-    <div id="phaser-game"></div>
+    <!-- All UI is created by src/ui/ui.js -->
+    <script type="module" src="./src/main.js"></script>
   </body>
 </html>
